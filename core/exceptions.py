@@ -1,0 +1,2 @@
+class DataFileNotFound(Exception):
+    pass
